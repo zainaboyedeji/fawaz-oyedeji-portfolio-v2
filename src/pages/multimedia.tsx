@@ -10,7 +10,7 @@ function Multimedia() {
         <div className="flex h-[60vh]">
          <iframe
   title="vimeo video"
-  src="https://player.vimeo.com/video/1182409810?autoplay=1&muted=1&loop=1&background=1"
+  src="https://player.vimeo.com/video/1182409810?muted=1&loop=1&autoplay=0"
   className="w-full"
   allow="autoplay; fullscreen; picture-in-picture"
   allowFullScreen

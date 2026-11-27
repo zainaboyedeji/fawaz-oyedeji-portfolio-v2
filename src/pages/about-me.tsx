@@ -32,12 +32,7 @@ function AboutMe() {
         </div>
         <div className="w-full md:w-3/5 flex flex-col justify-center text-sm md:text-base">
           <p className="mb-5">
-            Fawaz Oyedeji is a documentary photographer, photojournalist, and
-            historian from Nigeria whose work centers on exploring political
-            expression in Africa. His work examines how people interact with
-            power, understanding it not just as a repressive force but as one
-            that operates actively within various levels of social structures,
-            such as political authority, social class, institutions, and events.
+            Fawaz Oyedeji (He/Him) is a documentary photographer and photojournalist based in Lagos, Nigeria. His work examines how institutions, social formations and political structures shape the human experience, identity and behaviour.
           </p>
 
           <p className="mb-5">
